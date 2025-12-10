@@ -1,0 +1,24 @@
+m7ae3/
+│
+├── LICENSE
+├── README.md
+├── pom.xml
+├── src/
+│   ├── main/
+│   │   ├── java/
+│   │   │   └── com/example/contactos/
+│   │   │       ├── ContactosApplication.java
+│   │   │       ├── controller/
+│   │   │       │   └── ContactoController.java
+│   │   │       ├── model/
+│   │   │       │   └── Contacto.java
+│   │   │       └── repository/
+│   │   │           └── ContactoRepository.java
+│   │   └── resources/
+│   │       ├── templates/
+│   │       │   ├── index.html
+│   │       │   ├── crear.html
+│   │       │   └── editar.html
+│   │       └── application.properties
+│   └── test/
+│       └── (vacío o auto generado)
